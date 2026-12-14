@@ -11,7 +11,7 @@ void draw(){
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
+  ellipse(100,50,100,80);ellipse(100,130,100,80);ellipse(100,210,100,80); ellipse(100,50,20,0);ellipse(60,40,20,20);ellipse(130,40,20,20)
   
 
 }
@@ -19,7 +19,7 @@ void draw(){
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
 
-var fillR = 255;
+var fillR = 2000
 var fillG = 0;
 var fillB = 255;
 
